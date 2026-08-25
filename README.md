@@ -11,7 +11,7 @@ Cybersecurity Student | Aspiring Penetration Tester | Web Security Enthusiast
 </p>
 
 <p align="center">
-  <a href="https://github.com/[TU_USUARIO]">
+  <a href="https://github.com/M1ddagh">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -32,7 +32,7 @@ Cybersecurity Student | Aspiring Penetration Tester | Web Security Enthusiast
 * 🔬 Interested in understanding how systems, networks and applications can be attacked and secured
 * 🚀 Long-term goal: become a penetration tester specialized in Web Application Security
 
-### 🇪🇸 Sobre mí
+### Sobre mí
 
 Soy estudiante de Ingeniería Informática con enfoque en Ciberseguridad.
 
@@ -304,7 +304,7 @@ Cybersecurity
 
 <p align="center">
 
-<a href="https://github.com/[TU_USUARIO]">
+<a href="https://github.com/M1ddagh">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
